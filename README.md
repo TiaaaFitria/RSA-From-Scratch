@@ -2,7 +2,7 @@
 
 Author: Tia Fitria
 
-## 📌 Deskripsi
+Deskripsi
 Program ini merupakan implementasi algoritma RSA (Rivest, Shamir, Adleman) dari awal (from scratch) tanpa menggunakan library kriptografi eksternal.
 
 Program mencakup:
@@ -11,7 +11,7 @@ Program mencakup:
 - Proses dekripsi string
 - Output step-by-step per karakter
 
-## ⚙️ Cara Menjalankan Program
+Cara Menjalankan Program
 
 1. Pastikan Python 3 sudah terinstall
 2. Download file `rsa.py`
@@ -30,7 +30,7 @@ python rsa.py
    - Proses Dekripsi
    - Plaintext kembali
 
-## 🧠 Konsep RSA
+Konsep RSA
 
 Enkripsi:
 c = m^e mod n
